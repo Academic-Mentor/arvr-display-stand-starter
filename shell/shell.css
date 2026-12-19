@@ -1,0 +1,14 @@
+#views { position: fixed; left: 12px; top: 12px; z-index: 10; display: flex; gap: 6px; align-items: center; background: rgba(255,255,255,.95); border: 1px solid #cbd5e1; border-radius: 10px; padding: 6px 10px; font: 600 13px/1 system-ui, sans-serif; color: #334155; }
+#views button { font: inherit; border: 1px solid #cbd5e1; background: #fff; color: #334155; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+#views button.on { background: #2563eb; border-color: #2563eb; color: #fff; }
+#check { position: fixed; right: 12px; top: 12px; z-index: 10; width: 330px; background: rgba(255,255,255,.96); border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 14px; font: 13px/1.45 system-ui, sans-serif; color: #111827; }
+#check h2 { margin: 0 0 6px; font-size: 14px; text-transform: uppercase; letter-spacing: .05em; color: #43606f; }
+#check ul { list-style: none; margin: 0; padding: 0; }
+#check li { padding: 3px 0 3px 24px; position: relative; }
+#check li::before { position: absolute; left: 0; top: 2px; font-weight: 700; }
+#check li.pass::before { content: "✔"; color: #15803d; }
+#check li.fail::before { content: "✘"; color: #b91c1c; }
+#check li small { display: block; color: #6b7280; }
+#check-summary { margin-top: 8px; padding-top: 8px; border-top: 1px solid #e2e8f0; font-family: Menlo, Consolas, monospace; font-size: 12px; color: #334155; white-space: pre-line; }
+#check-summary b { font-family: system-ui, sans-serif; font-size: 13px; }
+#check-summary .ok { color: #15803d; } #check-summary .bad { color: #b91c1c; }

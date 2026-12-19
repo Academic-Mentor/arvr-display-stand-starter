@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Display Stand Builder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+  <link rel="stylesheet" href="shell/shell.css">
+</head>
+<body>
+  <a-scene background="color: #eaf2fb" renderer="antialias: true" vr-mode-ui="enabled: false">
+
+    <!-- ============ SHELL: do not edit this part ============ -->
+    <a-entity id="shell">
+      <a-plane rotation="-90 0 0" width="12" height="12" color="#f8fafc"></a-plane>
+      <!-- The stage: 1.2 m x 1.2 m, centred at 0 0 -3 -->
+      <a-plane id="stage-mat" position="0 0.002 -3" rotation="-90 0 0" width="1.2" height="1.2" color="#cbd5e1"></a-plane>
+      <a-entity id="ruler" position="0.9 0 -3.6"></a-entity>
+    </a-entity>
+    <a-entity id="cam" camera look-controls="enabled: false" wasd-controls="enabled: false" position="0 1.1 -0.4" rotation="-8 0 0"></a-entity>
+    <a-entity light="type: ambient; intensity: 0.7"></a-entity>
+    <a-entity light="type: directional; intensity: 0.9" position="2 4 1"></a-entity>
+    <!-- ============ END OF SHELL ============ -->
+
+
+    <!-- ============ STUDENT SCENE START ============ -->
+    <!-- Build everything inside this block.             -->
+    <a-entity id="student-scene">
+
+
+
+    </a-entity>
+    <!-- ============ STUDENT SCENE END ============ -->
+
+  </a-scene>
+
+  <div id="views">
+    <span>View:</span>
+    <button data-view="front" class="on">Front</button>
+    <button data-view="side">Side</button>
+    <button data-view="angled">Angled</button>
+  </div>
+  <div id="check"><h2>Scene Check</h2><ul id="check-list"><li>Loading...</li></ul><div id="check-summary"></div></div>
+
+  <script src="shell/shell.js"></script>
+</body>
+</html>
